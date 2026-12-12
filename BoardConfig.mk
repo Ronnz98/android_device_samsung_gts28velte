@@ -21,11 +21,12 @@ DEVICE_PATH := device/samsung/gts28velte
 # Assert
 TARGET_OTA_ASSERT_DEVICE := gts28velte
 
-# HIDL
-DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
-
 # Kernel
-TARGET_KERNEL_CONFIG := gts28velte_defconfig
+TARGET_KERNEL_CONFIG := \
+    gki_defconfig \
+    gts28velte_gki.fragment \
+    gts28velte_bringup_trim.fragment
+TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts28velte.dtb
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
