@@ -44,5 +44,9 @@ PRODUCT_PACKAGES += \
     libshims_rild_socket \
     rild
 
+# Memory Optimizations
+PRODUCT_PACKAGES += \
+    RemovePackages
+
 # Inherit from msm8976-common
 $(call inherit-product, device/samsung/msm8976-common/msm8976.mk)
