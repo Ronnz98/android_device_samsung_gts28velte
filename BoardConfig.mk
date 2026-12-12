@@ -31,5 +31,9 @@ TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts28velte.dtb
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 
+# Soong Namespaces
+PRODUCT_SOONG_NAMESPACES += \
+    $(DEVICE_PATH)/RemovePackages
+
 # inherit from the proprietary version
 -include vendor/samsung/gts28velte/BoardConfigVendor.mk
