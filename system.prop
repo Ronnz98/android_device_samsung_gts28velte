@@ -11,6 +11,9 @@ ro.qualcomm.bluetooth.pbap=true
 # Deactivate BatteryExternalStatsWorker
 ro.bluetooth.emb_wp_mode=false
 
+# Display
+ro.sf.lcd_density=320
+
 # Radio
 persist.data.netmgrd.qos.enable=true
 persist.data.qmi.adb_logmask=0
