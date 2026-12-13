@@ -40,7 +40,7 @@ PRODUCT_PACKAGES += \
 
 # Radio
 PRODUCT_PACKAGES += \
-    librmnetctl \
+    android.hardware.radio-service.compat \
     libshims_rild_socket \
     rild
 
